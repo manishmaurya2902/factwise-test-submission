@@ -1,0 +1,29 @@
+```gitignore
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables
+.env
+.env.*
+
+# Generated database data
+db/*
+!db/.gitkeep
+
+# Generated reports
+out/*
+
+# Editor settings
+.vscode/
+.idea/
+
+# Test cache
+.pytest_cache/
+.coverage
+htmlcov/
+```
